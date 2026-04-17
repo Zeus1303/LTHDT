@@ -1,0 +1,9 @@
+﻿  ConsoleApplication8.cpp
+  Food.cpp
+  Game.cpp
+  Snake.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 639 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  ConsoleApplication8.vcxproj -> C:\Users\ADMIN\source\repos\ConsoleApplication8\x64\Release\ConsoleApplication8.exe
